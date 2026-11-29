@@ -1,6 +1,6 @@
 public class RotateArrayRightByK{
     public static void main(String[] args) {
-        int Array[] = {1, 2, 3, 4, 5};
+        int Array[] = {1, 2, 3, 4, 5, 6, 7};
         int k = 2;
 
         for(int i = 0; i < k; i++){
