@@ -1,6 +1,6 @@
 public class SortArrayOfZerosOnesTwo{
     public static void main(String[] args) {
-        int Array[] = {2, 0, 2, 1, 1, 0};
+        int Array[] = {2, 0, 2, 1, 1, 0, 2, 1, 0};
         int count = 0;
         int count1 = 0;
         int count2 = 0;
