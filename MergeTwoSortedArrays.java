@@ -23,7 +23,6 @@ public class MergeTwoSortedArrays{
 
         for(int t = 0; t < Array3.length; t++){
            System.out.print(Array3[t] + " ");
-        }
-        
+        }        
     }
 }
