@@ -20,4 +20,4 @@ public class SortArrayOfZerosOnes{
             System.out.print(Array[j] + " ");
         }
     }
-}   
+}  
