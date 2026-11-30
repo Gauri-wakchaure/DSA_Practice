@@ -15,7 +15,7 @@ public class FindEquilibriumIndex{
                 equilibriumIndex = j;
                 break;
             }
-              leftSum = leftSum + Array[j];           
+            leftSum = leftSum + Array[j];           
         }
         System.out.println(equilibriumIndex);
     }
