@@ -3,7 +3,7 @@ public class FindStockBuyandSellMaxProfit{
         int Array[] = {7, 1, 5, 3, 6, 4};
         int minBuyingPrice = Array[0];
         int maxProfit = 0;
-        int profit = 0;
+        int profit;
 
         for(int i = 1; i < Array.length; i++){
              profit = Array[i] - minBuyingPrice;
