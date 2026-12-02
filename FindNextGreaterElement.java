@@ -1,6 +1,6 @@
 public class FindNextGreaterElement{
     public static void main(String[] args) {
-        int Array[] = {4, 5, 2, 25};
+        int Array[] = {4, 5, 2, 25, 82};
         int Answer = 0;
         boolean found = false;
 
