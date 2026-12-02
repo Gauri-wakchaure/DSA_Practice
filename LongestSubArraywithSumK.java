@@ -2,7 +2,7 @@ public class LongestSubArraywithSumK{
     public static void main(String[] args) {
         int Array[] = {10, 5, 2, 7, 1, 9};
         int k = 15;
-        int currentSum = 0;
+        int currentSum;
         int maxLength = 0;
         
 

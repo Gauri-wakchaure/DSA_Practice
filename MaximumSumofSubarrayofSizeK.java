@@ -3,7 +3,7 @@ public class MaximumSumofSubarrayofSizeK{
         int Array[] = {2, 1, 5, 1, 3, 2, 3};
         int k = 3;
         int currentSum = 0;
-        int maxSum = 0;
+        int maxSum;
 
         for(int i = 0; i < k; i++){
             currentSum = currentSum + Array[i];
